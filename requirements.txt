@@ -1,0 +1,2 @@
+# Great Thing - Task Management CLI Tool
+# No external dependencies required - uses only Python standard library
